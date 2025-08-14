@@ -184,11 +184,11 @@ vercel
 Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
 
 ## 📧 Contacto
-Tu Nombre - [@tuusuario](https://twitter.com/tuusuario) - tu@email.com
+Tu Nombre - [@tuusuario](https://twitter.com/edisonara) - edisonara@email.com
 
-Enlace del Proyecto: [https://github.com/tu-usuario/sistema-laboratorios](https://github.com/tu-usuario/sistema-laboratorios)
+Enlace del Proyecto: [https://github.com/edisonara/sistema-laboratorios](https://github.com/edisonara/sistema-laboratorios)
 
 ---
 <div align="center">
-  Hecho con ❤️ por Tu Nombre
+  Hecho con ❤️ por Edison Arambulo
 </div>
